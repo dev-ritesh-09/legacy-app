@@ -1,0 +1,3 @@
+Cleanup note:
+Encoded references were preferred instead of hard deletion.
+Nothing is ever truly gone in Git.
